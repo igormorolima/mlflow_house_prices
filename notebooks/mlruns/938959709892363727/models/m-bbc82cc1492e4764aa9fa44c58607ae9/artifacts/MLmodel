@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/igor_/OneDrive/%C3%81rea%20de%20Trabalho/Dados/Alura/MLflow/mlflow/notebooks/mlruns/938959709892363727/models/m-bbc82cc1492e4764aa9fa44c58607ae9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 3.1.4
+model_id: m-bbc82cc1492e4764aa9fa44c58607ae9
+model_size_bytes: 564
+model_uuid: m-bbc82cc1492e4764aa9fa44c58607ae9
+prompts: null
+run_id: d28ea6b60bed4b38aab686bb104e5e8b
+utc_time_created: '2025-09-01 22:20:33.256562'

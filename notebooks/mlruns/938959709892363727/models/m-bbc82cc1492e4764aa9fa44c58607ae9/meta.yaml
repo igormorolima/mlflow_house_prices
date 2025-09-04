@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/igor_/OneDrive/%C3%81rea%20de%20Trabalho/Dados/Alura/MLflow/mlflow/notebooks/mlruns/938959709892363727/models/m-bbc82cc1492e4764aa9fa44c58607ae9/artifacts
+creation_timestamp: 1756765233228
+experiment_id: '938959709892363727'
+last_updated_timestamp: 1756765238847
+model_id: m-bbc82cc1492e4764aa9fa44c58607ae9
+model_type: null
+name: lr
+source_run_id: d28ea6b60bed4b38aab686bb104e5e8b
+status: 2
+status_message: null

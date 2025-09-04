@@ -1,0 +1,22 @@
+artifact_path: "file:///C:/Users/igor_/OneDrive/\xC1rea de Trabalho/Dados/Alura/MLflow/mlflow/artifacts/1/models/m-788c2acb4e97495b8943d04e7592bf37/artifacts"
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.9.7
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.core.Booster
+    model_format: xgb
+    xgb_version: 2.1.1
+mlflow_version: 3.1.4
+model_id: m-788c2acb4e97495b8943d04e7592bf37
+model_size_bytes: 26688
+model_uuid: m-788c2acb4e97495b8943d04e7592bf37
+prompts: null
+run_id: 73f8d30a5304432ebccde0e83d2766ff
+utc_time_created: '2025-09-03 19:49:48.114936'

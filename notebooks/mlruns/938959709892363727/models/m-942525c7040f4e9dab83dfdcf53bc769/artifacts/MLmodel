@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/igor_/OneDrive/%C3%81rea%20de%20Trabalho/Dados/Alura/MLflow/mlflow/notebooks/mlruns/938959709892363727/models/m-942525c7040f4e9dab83dfdcf53bc769/artifacts
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.9.7
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.1.1
+mlflow_version: 3.1.4
+model_id: m-942525c7040f4e9dab83dfdcf53bc769
+model_size_bytes: 317494
+model_uuid: m-942525c7040f4e9dab83dfdcf53bc769
+prompts: null
+run_id: 60e72faa45514073ac94c63e92463238
+utc_time_created: '2025-09-01 22:27:55.275542'

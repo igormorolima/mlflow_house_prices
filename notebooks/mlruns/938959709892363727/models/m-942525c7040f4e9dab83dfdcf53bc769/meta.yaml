@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/igor_/OneDrive/%C3%81rea%20de%20Trabalho/Dados/Alura/MLflow/mlflow/notebooks/mlruns/938959709892363727/models/m-942525c7040f4e9dab83dfdcf53bc769/artifacts
+creation_timestamp: 1756765675239
+experiment_id: '938959709892363727'
+last_updated_timestamp: 1756765680061
+model_id: m-942525c7040f4e9dab83dfdcf53bc769
+model_type: null
+name: xgboost
+source_run_id: 60e72faa45514073ac94c63e92463238
+status: 2
+status_message: null
